@@ -1,0 +1,83 @@
+<!-- Modificado por Luana Gomes | 2025 -->
+
+
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>South Park Machine</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="body">
+
+    <center>
+
+        <div class="header"></div>
+        <div class="titulos"></div>
+        <h1 class="fonte_1">South Park Machine</h1>
+        <h3 class="fonte_2">Digite um número decimal:</h3>
+        <input id="demo1" type="text" placeholder="Digite um número">
+        <br><br>
+        </div>
+
+        <div class="div_button">
+            <button class="button" onclick="converter()">Converter</button>
+        </div>
+
+
+        <div class="result">
+            <h3 class="fonte_3">Resultados:</h3>
+            <p class="octal">Octal:
+            <div id="demo2"></div>
+            </p>
+            <p class="hexadecimal">Hexadecimal:
+            <div id="demo3"></div>
+            </p>
+            <p class="binario">Binário:
+            <div id="demo4"></div>
+            </p>
+        </div>
+
+        <div class="img">
+            <img class="img_alunos" id="imagem_aluno" src="file:///D:/Luana/Downloads/south%20park.png" alt="aluno">
+            <img class="img_professor" id="imagem_professor" src="file:///D:/Luana/Downloads/professor_serio.png"
+                alt="professor">
+        </div>
+
+    </center>
+
+    <script>
+        function converter() {
+            var decimal = Number(demo1.value);
+
+            demo2.innerHTML = decimal.toString(8);
+            demo3.innerHTML = decimal.toString(16);
+            demo4.innerHTML = decimal.toString(2);
+
+            const Imagem_aluno = "file:///D:/Luana/Downloads/south%20park%20feliz.png"; // novas imagens que vão ser colocadas ao clicar no botão
+            const Imagem_professor = "file:///D:/Luana/Downloads/sra.garrisona%20sorrindo.png"; // o const serve para não alterar o valor, apenas estou definindo o valor dela
+
+            const aluno = document.getElementById("imagem_aluno"); // faz a manipulação da imagem, ao clicar o botão 
+            const professor = document.getElementById("imagem_professor");
+
+            aluno.src = Imagem_aluno; // troca a imagem pela nova que foi substituida
+            professor.src = Imagem_professor;
+
+
+            aluno.style.marginTop = "-150px"; // aqui está mudando o estilo da imagem alterada
+            aluno.style.width = "800px";
+            aluno.style.height = "400px";
+
+            professor.style.position = "relative";
+            professor.style.top = "-150px";
+            professor.style.width = "600px";
+            professor.style.height = "500px";
+
+        }
+    </script>
+</body>
+
+</html>

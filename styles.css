@@ -1,0 +1,63 @@
+.body {
+    background-image: url('file:///D:/Luana/Downloads/sr%20garrison%20sala%20de%20aula.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.header {
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+    justify-content: center;
+    margin-top: 3%;
+}
+
+.fonte_1,
+.fonte_2,
+.fonte_3 {
+    color: white;
+}
+
+.div_button {
+    margin-bottom: 50px; /*espaço a baixo */
+    
+}
+
+.div_button button {
+    color: white;
+    background-color: black;
+}
+
+
+.result {
+    color: white;
+    display: flex;
+    justify-content: center;
+    gap: 20px; /*controlar o tamanho da distancia */
+    margin-top: 30px;   /*espaco a cima */
+  
+}
+
+.img {
+   display: flex;
+    justify-content: space-between; /* aluno na esquerda e professor na direita */
+    align-items: center;
+    position: fixed;
+    width: 100%;
+}
+
+.img_alunos {
+     margin-top: -150px; /* sobe ou desce o aluno */
+    width: 900px;
+    height: 500px;
+   
+}
+
+.img_professor {
+    position: relative; 
+     top: -150px; /* se colocar negativo a imagem sobe */
+     width: 200px;  /* largura em pixels */
+    height: 500px;
+}
